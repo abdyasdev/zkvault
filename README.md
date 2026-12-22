@@ -21,7 +21,7 @@ docker compose up
 ## This should be done inside the "handler" container
 
 ```bash
-docker exec -it zkp_smart_contract-handler-1 /bin/bash
+docker exec -it zkvault-handler-1 /bin/bash
 cd contracts
 ```
 
